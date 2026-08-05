@@ -1,0 +1,48 @@
+Metadata-Version: 2.4
+Name: telstop
+Version: 1.0.0
+Summary: A Telangana Regional Stopword Library for NLP
+Author: Dileep Somanapalli
+Author-email: your_email@example.com
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Dynamic: author
+Dynamic: author-email
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: requires-python
+Dynamic: summary
+
+# TelStop
+
+## Description
+
+TelStop is a Python library that provides Telangana regional stopwords for Natural Language Processing (NLP). It helps remove common conversational words from Telugu text. The library also includes a custom `safe_pow()` function where `0 ** 0 = 0`.
+
+## Features
+
+- Telangana stopwords
+- Social media stopwords
+- Remove stopwords from text
+- Check stopwords
+- `safe_pow()` function
+
+## Requirements
+
+- Python 3.8+
+- pytest
+
+## Usage
+
+```python
+from telstop import remove_stopwords, safe_pow
+
+text = "రా నువ్వు హైదరాబాద్ వెళ్లు"
+
+print(remove_stopwords(text))
+print(safe_pow(0,0))
+```
+
+## Author
+
+Dileep Somanapalli

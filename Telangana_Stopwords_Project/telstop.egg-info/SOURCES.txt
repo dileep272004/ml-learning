@@ -1,0 +1,14 @@
+README.md
+setup.py
+telstop/__init__.py
+telstop/cleaner.py
+telstop/loader.py
+telstop/mathutils.py
+telstop.egg-info/PKG-INFO
+telstop.egg-info/SOURCES.txt
+telstop.egg-info/dependency_links.txt
+telstop.egg-info/top_level.txt
+telstop/stopwords/filler.txt
+telstop/stopwords/social.txt
+telstop/stopwords/telangana.txt
+tests/test_telstop.py

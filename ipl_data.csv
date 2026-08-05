@@ -1,0 +1,51 @@
+match_id,team,opponent,venue,player_role,runs_scored,balls_faced,strike_rate,wickets,economy,age,match_result,commentary
+1,PBKS,RCB,Chinnaswamy,,38.0,20.0,52.71,1.0,8.98,28.0,Win,Spin bowlers turned the game around in the middle overs.
+2,KKR,CSK,Chepauk,Wicket-Keeper,1.0,59.0,124.08,0.0,4.68,,Win,Spin bowlers turned the game around in the middle overs.
+3,RR,KKR,Wankhede,Wicket-Keeper,2.0,36.0,76.82,0.0,4.41,19.0,Tie,"The crowd was electric tonight, great atmosphere."
+4,SRH,MI,Feroz Shah Kotla,Bowler,112.0,19.0,,0.0,8.25,23.0,Win,Spin bowlers turned the game around in the middle overs.
+5,PBKS,RR,Narendra Modi Stadium,Bowler,100.0,67.0,161.63,2.0,8.33,31.0,Tie,Amazing fielding efforts saved many runs today.
+6,LSG,KKR,Eden Gardens,All-Rounder,112.0,19.0,158.14,5.0,9.1,22.0,Loss,Brilliant bowling performance!! Bowlers dominated the game.
+7,RCB,MI,Chinnaswamy,Wicket-Keeper,55.0,20.0,96.21,4.0,9.81,,Win,"The crowd was electric tonight, great atmosphere."
+8,PBKS,DC,Feroz Shah Kotla,Bowler,80.0,71.0,131.38,1.0,11.81,34.0,Tie,Poor batting display from the top order today :(
+9,RR,DC,Eden Gardens,All-Rounder,58.0,52.0,126.32,1.0,8.13,20.0,Tie,
+10,SRH,LSG,Eden Gardens,Wicket-Keeper,112.0,33.0,145.45,2.0,6.58,35.0,Loss,Spin bowlers turned the game around in the middle overs.
+11,KKR,KKR,Wankhede,Batsman,1.0,40.0,87.57,1.0,10.36,38.0,Win,Spin bowlers turned the game around in the middle overs.
+12,RR,DC,Eden Gardens,,1.0,39.0,138.48,0.0,6.17,30.0,Win,What a fantastic match! Thrilling finish to the last over.
+13,RR,MI,Narendra Modi Stadium,Bowler,91.0,1.0,196.83,4.0,7.51,36.0,Tie,Captain's decision to bat first was a blunder!!!
+14,RCB,LSG,Feroz Shah Kotla,Batsman,53.0,11.0,,3.0,4.63,21.0,Win,"The crowd was electric tonight, great atmosphere."
+15,DC,MI,Eden Gardens,Batsman,86.0,57.0,185.91,1.0,4.2,19.0,Tie,"Rain interrupted play twice, frustrating for fans."
+16,SRH,LSG,Wankhede,Batsman,100.0,50.0,,0.0,11.7,19.0,Win,Spin bowlers turned the game around in the middle overs.
+17,MI,KKR,Narendra Modi Stadium,All-Rounder,95.0,23.0,102.51,3.0,10.69,37.0,Tie,
+18,RR,RR,Chepauk,Bowler,96.0,31.0,146.77,4.0,9.57,29.0,Win,Poor batting display from the top order today :(
+19,DC,PBKS,Feroz Shah Kotla,Batsman,0.0,42.0,150.34,3.0,7.27,23.0,Loss,Spin bowlers turned the game around in the middle overs.
+20,MI,GT,Eden Gardens,Wicket-Keeper,18.0,7.0,179.63,0.0,5.39,30.0,Win,Poor batting display from the top order today :(
+21,SRH,RR,Wankhede,Batsman,1.0,16.0,84.53,5.0,5.25,21.0,Win,Amazing fielding efforts saved many runs today.
+22,CSK,SRH,Chepauk,Batsman,52.0,60.0,124.88,5.0,6.0,19.0,Loss,Amazing fielding efforts saved many runs today.
+23,LSG,MI,,All-Rounder,,2.0,135.8,3.0,8.39,19.0,Win,Captain's decision to bat first was a blunder!!!
+24,DC,SRH,,All-Rounder,89.0,1.0,165.28,2.0,9.72,26.0,Loss,Brilliant bowling performance!! Bowlers dominated the game.
+25,GT,RR,Narendra Modi Stadium,Bowler,31.0,48.0,56.54,3.0,9.28,28.0,Win,"Rain interrupted play twice, frustrating for fans."
+26,CSK,LSG,Eden Gardens,,69.0,12.0,199.18,1.0,6.24,,Tie,What a fantastic match! Thrilling finish to the last over.
+27,LSG,GT,Wankhede,All-Rounder,,69.0,120.49,1.0,11.64,30.0,Tie,Captain's decision to bat first was a blunder!!!
+28,RCB,GT,Chinnaswamy,Batsman,118.0,37.0,91.93,5.0,9.9,31.0,Win,"Average match, nothing special to write about."
+29,PBKS,CSK,Narendra Modi Stadium,Bowler,67.0,32.0,182.52,2.0,8.43,30.0,Win,What a fantastic match! Thrilling finish to the last over.
+30,KKR,GT,Chinnaswamy,Batsman,54.0,9.0,162.16,0.0,8.89,32.0,Win,"The crowd was electric tonight, great atmosphere."
+31,GT,PBKS,Feroz Shah Kotla,Batsman,74.0,19.0,192.96,1.0,7.36,,Tie,
+32,RCB,GT,Narendra Modi Stadium,All-Rounder,55.0,48.0,99.61,5.0,5.98,37.0,Win,"Average match, nothing special to write about."
+33,SRH,RR,Narendra Modi Stadium,Bowler,16.0,3.0,132.91,4.0,6.85,36.0,Tie,"Average match, nothing special to write about."
+34,RCB,CSK,Eden Gardens,Wicket-Keeper,37.0,20.0,,5.0,10.06,21.0,Loss,Captain's decision to bat first was a blunder!!!
+35,PBKS,RR,Narendra Modi Stadium,Wicket-Keeper,23.0,24.0,197.05,1.0,4.12,35.0,Tie,Brilliant bowling performance!! Bowlers dominated the game.
+36,SRH,RR,Chinnaswamy,All-Rounder,68.0,54.0,61.3,1.0,4.93,26.0,Tie,Captain's decision to bat first was a blunder!!!
+37,GT,RCB,Narendra Modi Stadium,All-Rounder,115.0,33.0,95.85,5.0,4.37,28.0,Loss,"The crowd was electric tonight, great atmosphere."
+38,PBKS,CSK,Eden Gardens,Bowler,97.0,24.0,78.64,0.0,4.33,20.0,Tie,Spin bowlers turned the game around in the middle overs.
+39,MI,RR,Eden Gardens,,69.0,75.0,90.27,3.0,10.84,37.0,Win,Spin bowlers turned the game around in the middle overs.
+40,KKR,RCB,Feroz Shah Kotla,Wicket-Keeper,85.0,72.0,122.79,1.0,9.63,27.0,Win,Brilliant bowling performance!! Bowlers dominated the game.
+41,GT,RCB,Chinnaswamy,Wicket-Keeper,10.0,36.0,105.9,5.0,7.79,25.0,Tie,"The crowd was electric tonight, great atmosphere."
+42,MI,CSK,Chepauk,Batsman,111.0,38.0,109.2,5.0,4.78,22.0,Win,Brilliant bowling performance!! Bowlers dominated the game.
+43,LSG,SRH,Chepauk,Wicket-Keeper,15.0,25.0,176.63,2.0,7.93,39.0,Tie,Poor batting display from the top order today :(
+44,GT,LSG,Narendra Modi Stadium,Batsman,96.0,18.0,189.5,3.0,7.79,36.0,Win,Spin bowlers turned the game around in the middle overs.
+45,LSG,PBKS,Feroz Shah Kotla,Bowler,72.0,66.0,60.56,4.0,5.39,31.0,Win,"Average match, nothing special to write about."
+46,SRH,LSG,Wankhede,Batsman,58.0,54.0,81.34,0.0,7.47,29.0,Tie,"Rain interrupted play twice, frustrating for fans."
+47,MI,GT,Narendra Modi Stadium,Bowler,,35.0,150.67,4.0,7.19,22.0,Win,
+48,KKR,PBKS,,Wicket-Keeper,79.0,61.0,103.8,3.0,8.93,39.0,Tie,"The crowd was electric tonight, great atmosphere."
+49,PBKS,GT,Chinnaswamy,Wicket-Keeper,92.0,41.0,88.12,3.0,9.08,22.0,Win,What a fantastic match! Thrilling finish to the last over.
+50,RR,RR,Chinnaswamy,Bowler,,33.0,,3.0,4.36,28.0,Win,Brilliant bowling performance!! Bowlers dominated the game.
